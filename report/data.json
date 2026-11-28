@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-11-27T21:46:20.394952+00:00",
+  "generated_at": "2026-11-28T20:41:42.695492+00:00",
   "daily": [
-    {
-      "date": "20261028",
-      "sessions": 10,
-      "users": 9,
-      "pageviews": 9
-    },
     {
       "date": "20261029",
       "sessions": 19,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261127",
-      "sessions": 7,
-      "users": 6,
-      "pageviews": 8
+      "sessions": 18,
+      "users": 14,
+      "pageviews": 20
+    },
+    {
+      "date": "20261128",
+      "sessions": 5,
+      "users": 4,
+      "pageviews": 5
     }
   ],
   "totals": {
-    "sessions": 394,
-    "users": 342,
-    "pageviews": 398
+    "sessions": 400,
+    "users": 347,
+    "pageviews": 406
   },
   "applications": [
     {
@@ -200,11 +200,11 @@
     },
     {
       "name": "kitchen",
-      "count": 4
+      "count": 5
     },
     {
       "name": "walls",
-      "count": 1
+      "count": 2
     }
   ],
   "colors_viewed": [
@@ -217,27 +217,19 @@
       "count": 4
     },
     {
-      "name": "Calacatta Florida",
-      "count": 4
-    },
-    {
       "name": "Calacatta Golden Pearl",
       "count": 4
     },
     {
-      "name": "Frost White",
-      "count": 4
+      "name": "Calacatta Florida",
+      "count": 3
+    },
+    {
+      "name": "Iceberg",
+      "count": 3
     },
     {
       "name": "Calacatta Almond",
-      "count": 3
-    },
-    {
-      "name": "Pure White",
-      "count": 3
-    },
-    {
-      "name": "Calacatta Porto",
       "count": 2
     },
     {
@@ -245,15 +237,7 @@
       "count": 2
     },
     {
-      "name": "Galaxy Gray",
-      "count": 2
-    },
-    {
       "name": "Galaxy White",
-      "count": 2
-    },
-    {
-      "name": "Iceberg",
       "count": 2
     },
     {
@@ -261,26 +245,42 @@
       "count": 2
     },
     {
+      "name": "Pure White",
+      "count": 2
+    },
+    {
       "name": "Calacatta Monaco",
+      "count": 1
+    },
+    {
+      "name": "Calacatta Porto",
       "count": 1
     },
     {
       "name": "Calacatta Salamanca",
       "count": 1
+    },
+    {
+      "name": "Calacatta Statuario",
+      "count": 1
+    },
+    {
+      "name": "Frost White",
+      "count": 1
     }
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 24,
+  "downloads_catalog": 25,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 154
+      "users": 156
     },
     {
       "name": "Mexico",
-      "users": 57
+      "users": 55
     },
     {
       "name": "Singapore",
@@ -292,19 +292,19 @@
     },
     {
       "name": "(not set)",
-      "users": 11
+      "users": 12
     },
     {
       "name": "Brazil",
       "users": 7
     },
     {
-      "name": "India",
-      "users": 6
+      "name": "Canada",
+      "users": 7
     },
     {
-      "name": "Canada",
-      "users": 5
+      "name": "India",
+      "users": 6
     },
     {
       "name": "France",
