@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:41:42.695492+00:00",
+  "generated_at": "2026-11-29T21:05:26.720615+00:00",
   "daily": [
-    {
-      "date": "20261029",
-      "sessions": 19,
-      "users": 17,
-      "pageviews": 20
-    },
     {
       "date": "20261030",
       "sessions": 12,
@@ -183,20 +177,26 @@
     },
     {
       "date": "20261128",
-      "sessions": 5,
-      "users": 4,
-      "pageviews": 5
+      "sessions": 16,
+      "users": 14,
+      "pageviews": 16
+    },
+    {
+      "date": "20261129",
+      "sessions": 3,
+      "users": 3,
+      "pageviews": 3
     }
   ],
   "totals": {
-    "sessions": 400,
-    "users": 347,
-    "pageviews": 406
+    "sessions": 395,
+    "users": 343,
+    "pageviews": 400
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 14
+      "count": 13
     },
     {
       "name": "kitchen",
@@ -210,7 +210,7 @@
   "colors_viewed": [
     {
       "name": "Calacatta Bengala",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Calacatta Carola",
@@ -271,20 +271,20 @@
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 25,
+  "downloads_catalog": 21,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 156
+      "users": 153
     },
     {
       "name": "Mexico",
-      "users": 55
+      "users": 52
     },
     {
       "name": "Singapore",
-      "users": 34
+      "users": 36
     },
     {
       "name": "China",
@@ -292,11 +292,11 @@
     },
     {
       "name": "(not set)",
-      "users": 12
+      "users": 13
     },
     {
       "name": "Brazil",
-      "users": 7
+      "users": 8
     },
     {
       "name": "Canada",
@@ -304,14 +304,14 @@
     },
     {
       "name": "India",
-      "users": 6
+      "users": 7
     },
     {
       "name": "France",
       "users": 5
     },
     {
-      "name": "Germany",
+      "name": "Hong Kong",
       "users": 5
     }
   ]
