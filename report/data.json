@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:05:26.720615+00:00",
+  "generated_at": "2026-12-01T03:27:42.491477+00:00",
   "daily": [
-    {
-      "date": "20261030",
-      "sessions": 12,
-      "users": 11,
-      "pageviews": 14
-    },
     {
       "date": "20261031",
       "sessions": 9,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261129",
-      "sessions": 3,
-      "users": 3,
-      "pageviews": 3
+      "sessions": 22,
+      "users": 18,
+      "pageviews": 20
+    },
+    {
+      "date": "20261130",
+      "sessions": 9,
+      "users": 6,
+      "pageviews": 11
     }
   ],
   "totals": {
-    "sessions": 395,
-    "users": 343,
-    "pageviews": 400
+    "sessions": 411,
+    "users": 353,
+    "pageviews": 414
   },
   "applications": [
     {
@@ -213,15 +213,7 @@
       "count": 6
     },
     {
-      "name": "Calacatta Carola",
-      "count": 4
-    },
-    {
       "name": "Calacatta Golden Pearl",
-      "count": 4
-    },
-    {
-      "name": "Calacatta Florida",
       "count": 3
     },
     {
@@ -229,28 +221,24 @@
       "count": 3
     },
     {
+      "name": "Lyra",
+      "count": 3
+    },
+    {
       "name": "Calacatta Almond",
+      "count": 2
+    },
+    {
+      "name": "Calacatta Carola",
+      "count": 2
+    },
+    {
+      "name": "Calacatta Florida",
       "count": 2
     },
     {
       "name": "Calacatta Victoria",
       "count": 2
-    },
-    {
-      "name": "Galaxy White",
-      "count": 2
-    },
-    {
-      "name": "Lyra",
-      "count": 2
-    },
-    {
-      "name": "Pure White",
-      "count": 2
-    },
-    {
-      "name": "Calacatta Monaco",
-      "count": 1
     },
     {
       "name": "Calacatta Porto",
@@ -265,13 +253,25 @@
       "count": 1
     },
     {
-      "name": "Frost White",
+      "name": "Galaxy Gray",
+      "count": 1
+    },
+    {
+      "name": "Galaxy Sand",
+      "count": 1
+    },
+    {
+      "name": "Galaxy White",
+      "count": 1
+    },
+    {
+      "name": "Iced White",
       "count": 1
     }
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 21,
+  "downloads_catalog": 23,
   "quote_form_submits": 0,
   "countries": [
     {
@@ -280,7 +280,7 @@
     },
     {
       "name": "Mexico",
-      "users": 52
+      "users": 49
     },
     {
       "name": "Singapore",
@@ -288,7 +288,7 @@
     },
     {
       "name": "China",
-      "users": 26
+      "users": 33
     },
     {
       "name": "(not set)",
@@ -307,11 +307,11 @@
       "users": 7
     },
     {
-      "name": "France",
-      "users": 5
+      "name": "Hong Kong",
+      "users": 6
     },
     {
-      "name": "Hong Kong",
+      "name": "France",
       "users": 5
     }
   ]
