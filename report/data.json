@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:27:42.491477+00:00",
+  "generated_at": "2026-12-02T11:30:54.484251+00:00",
   "daily": [
-    {
-      "date": "20261031",
-      "sessions": 9,
-      "users": 9,
-      "pageviews": 11
-    },
-    {
-      "date": "20261101",
-      "sessions": 3,
-      "users": 2,
-      "pageviews": 3
-    },
     {
       "date": "20261102",
       "sessions": 26,
@@ -183,20 +171,26 @@
     },
     {
       "date": "20261130",
-      "sessions": 9,
-      "users": 6,
-      "pageviews": 11
+      "sessions": 15,
+      "users": 11,
+      "pageviews": 18
+    },
+    {
+      "date": "20261201",
+      "sessions": 22,
+      "users": 20,
+      "pageviews": 25
     }
   ],
   "totals": {
-    "sessions": 411,
-    "users": 353,
-    "pageviews": 414
+    "sessions": 427,
+    "users": 363,
+    "pageviews": 432
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 13
+      "count": 12
     },
     {
       "name": "kitchen",
@@ -210,18 +204,30 @@
   "colors_viewed": [
     {
       "name": "Calacatta Bengala",
-      "count": 6
+      "count": 5
+    },
+    {
+      "name": "Iceberg",
+      "count": 5
     },
     {
       "name": "Calacatta Golden Pearl",
       "count": 3
     },
     {
-      "name": "Iceberg",
+      "name": "Galaxy White",
+      "count": 3
+    },
+    {
+      "name": "Iced White",
       "count": 3
     },
     {
       "name": "Lyra",
+      "count": 3
+    },
+    {
+      "name": "Pure White",
       "count": 3
     },
     {
@@ -241,31 +247,19 @@
       "count": 2
     },
     {
+      "name": "Galaxy Sand",
+      "count": 2
+    },
+    {
+      "name": "Snow White",
+      "count": 2
+    },
+    {
       "name": "Calacatta Porto",
       "count": 1
     },
     {
       "name": "Calacatta Salamanca",
-      "count": 1
-    },
-    {
-      "name": "Calacatta Statuario",
-      "count": 1
-    },
-    {
-      "name": "Galaxy Gray",
-      "count": 1
-    },
-    {
-      "name": "Galaxy Sand",
-      "count": 1
-    },
-    {
-      "name": "Galaxy White",
-      "count": 1
-    },
-    {
-      "name": "Iced White",
       "count": 1
     }
   ],
@@ -276,19 +270,19 @@
   "countries": [
     {
       "name": "United States",
-      "users": 153
+      "users": 158
     },
     {
       "name": "Mexico",
-      "users": 49
+      "users": 51
     },
     {
       "name": "Singapore",
-      "users": 36
+      "users": 34
     },
     {
       "name": "China",
-      "users": 33
+      "users": 32
     },
     {
       "name": "(not set)",
@@ -296,10 +290,14 @@
     },
     {
       "name": "Brazil",
-      "users": 8
+      "users": 9
     },
     {
       "name": "Canada",
+      "users": 7
+    },
+    {
+      "name": "Hong Kong",
       "users": 7
     },
     {
@@ -307,12 +305,8 @@
       "users": 7
     },
     {
-      "name": "Hong Kong",
-      "users": 6
-    },
-    {
       "name": "France",
-      "users": 5
+      "users": 6
     }
   ]
 }
