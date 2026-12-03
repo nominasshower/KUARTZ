@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-02T11:30:54.484251+00:00",
+  "generated_at": "2026-12-03T15:31:50.935286+00:00",
   "daily": [
-    {
-      "date": "20261102",
-      "sessions": 26,
-      "users": 25,
-      "pageviews": 27
-    },
     {
       "date": "20261103",
       "sessions": 12,
@@ -180,17 +174,29 @@
       "sessions": 22,
       "users": 20,
       "pageviews": 25
+    },
+    {
+      "date": "20261202",
+      "sessions": 21,
+      "users": 19,
+      "pageviews": 19
+    },
+    {
+      "date": "20261203",
+      "sessions": 2,
+      "users": 2,
+      "pageviews": 2
     }
   ],
   "totals": {
-    "sessions": 427,
-    "users": 363,
-    "pageviews": 432
+    "sessions": 422,
+    "users": 357,
+    "pageviews": 426
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 12
+      "count": 11
     },
     {
       "name": "kitchen",
@@ -211,11 +217,11 @@
       "count": 5
     },
     {
-      "name": "Calacatta Golden Pearl",
-      "count": 3
+      "name": "Galaxy White",
+      "count": 4
     },
     {
-      "name": "Galaxy White",
+      "name": "Calacatta Golden Pearl",
       "count": 3
     },
     {
@@ -274,23 +280,23 @@
     },
     {
       "name": "Mexico",
-      "users": 51
-    },
-    {
-      "name": "Singapore",
-      "users": 34
+      "users": 50
     },
     {
       "name": "China",
-      "users": 32
+      "users": 31
     },
     {
-      "name": "(not set)",
-      "users": 13
+      "name": "Singapore",
+      "users": 31
     },
     {
       "name": "Brazil",
       "users": 9
+    },
+    {
+      "name": "(not set)",
+      "users": 8
     },
     {
       "name": "Canada",
@@ -301,11 +307,11 @@
       "users": 7
     },
     {
-      "name": "India",
-      "users": 7
+      "name": "Germany",
+      "users": 6
     },
     {
-      "name": "France",
+      "name": "India",
       "users": 6
     }
   ]
