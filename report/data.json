@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:18:41.534530+00:00",
+  "generated_at": "2026-12-05T21:03:33.567689+00:00",
   "daily": [
-    {
-      "date": "20261104",
-      "sessions": 19,
-      "users": 16,
-      "pageviews": 17
-    },
     {
       "date": "20261105",
       "sessions": 9,
@@ -183,24 +177,30 @@
     },
     {
       "date": "20261204",
-      "sessions": 4,
-      "users": 4,
-      "pageviews": 4
+      "sessions": 18,
+      "users": 17,
+      "pageviews": 19
+    },
+    {
+      "date": "20261205",
+      "sessions": 1,
+      "users": 1,
+      "pageviews": 1
     }
   ],
   "totals": {
-    "sessions": 424,
-    "users": 359,
-    "pageviews": 428
+    "sessions": 420,
+    "users": 357,
+    "pageviews": 427
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 13
+      "count": 14
     },
     {
       "name": "kitchen",
-      "count": 5
+      "count": 4
     },
     {
       "name": "walls",
@@ -210,15 +210,27 @@
   "colors_viewed": [
     {
       "name": "Calacatta Bengala",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Iceberg",
-      "count": 5
+      "count": 6
+    },
+    {
+      "name": "Calacatta Florida",
+      "count": 4
     },
     {
       "name": "Galaxy White",
       "count": 4
+    },
+    {
+      "name": "Calacatta Almond",
+      "count": 3
+    },
+    {
+      "name": "Calacatta Victoria",
+      "count": 3
     },
     {
       "name": "Iced White",
@@ -233,15 +245,11 @@
       "count": 3
     },
     {
-      "name": "Calacatta Almond",
-      "count": 2
+      "name": "Snow White",
+      "count": 3
     },
     {
       "name": "Calacatta Carola",
-      "count": 2
-    },
-    {
-      "name": "Calacatta Florida",
       "count": 2
     },
     {
@@ -249,7 +257,7 @@
       "count": 2
     },
     {
-      "name": "Calacatta Victoria",
+      "name": "Frost White",
       "count": 2
     },
     {
@@ -257,53 +265,41 @@
       "count": 2
     },
     {
-      "name": "Snow White",
-      "count": 2
-    },
-    {
-      "name": "Calacatta Porto",
-      "count": 1
-    },
-    {
-      "name": "Calacatta Salamanca",
+      "name": "Calacatta Monaco",
       "count": 1
     }
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 21,
+  "downloads_catalog": 19,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 157
+      "users": 160
     },
     {
       "name": "Mexico",
       "users": 52
     },
     {
-      "name": "China",
-      "users": 31
-    },
-    {
       "name": "Singapore",
       "users": 31
     },
     {
-      "name": "Brazil",
-      "users": 9
+      "name": "China",
+      "users": 26
     },
     {
-      "name": "(not set)",
+      "name": "Brazil",
       "users": 8
     },
     {
       "name": "Canada",
-      "users": 7
+      "users": 8
     },
     {
-      "name": "Hong Kong",
+      "name": "(not set)",
       "users": 7
     },
     {
@@ -311,8 +307,12 @@
       "users": 6
     },
     {
-      "name": "Germany",
+      "name": "Hong Kong",
       "users": 6
+    },
+    {
+      "name": "Germany",
+      "users": 5
     }
   ]
 }
