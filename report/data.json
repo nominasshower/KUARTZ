@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-05T21:03:33.567689+00:00",
+  "generated_at": "2026-12-06T21:02:02.532214+00:00",
   "daily": [
-    {
-      "date": "20261105",
-      "sessions": 9,
-      "users": 9,
-      "pageviews": 10
-    },
     {
       "date": "20261106",
       "sessions": 9,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261205",
+      "sessions": 7,
+      "users": 6,
+      "pageviews": 7
+    },
+    {
+      "date": "20261206",
       "sessions": 1,
       "users": 1,
       "pageviews": 1
     }
   ],
   "totals": {
-    "sessions": 420,
-    "users": 357,
-    "pageviews": 427
+    "sessions": 418,
+    "users": 354,
+    "pageviews": 424
   },
   "applications": [
     {
@@ -276,11 +276,11 @@
   "countries": [
     {
       "name": "United States",
-      "users": 160
+      "users": 157
     },
     {
       "name": "Mexico",
-      "users": 52
+      "users": 50
     },
     {
       "name": "Singapore",
@@ -291,6 +291,10 @@
       "users": 26
     },
     {
+      "name": "(not set)",
+      "users": 8
+    },
+    {
       "name": "Brazil",
       "users": 8
     },
@@ -299,12 +303,8 @@
       "users": 8
     },
     {
-      "name": "(not set)",
-      "users": 7
-    },
-    {
       "name": "France",
-      "users": 6
+      "users": 7
     },
     {
       "name": "Hong Kong",
