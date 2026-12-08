@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-08T02:44:01.539238+00:00",
+  "generated_at": "2026-12-08T23:52:39.292660+00:00",
   "daily": [
-    {
-      "date": "20261107",
-      "sessions": 9,
-      "users": 6,
-      "pageviews": 11
-    },
     {
       "date": "20261108",
       "sessions": 14,
@@ -183,20 +177,26 @@
     },
     {
       "date": "20261207",
-      "sessions": 7,
-      "users": 7,
-      "pageviews": 7
+      "sessions": 11,
+      "users": 11,
+      "pageviews": 11
+    },
+    {
+      "date": "20261208",
+      "sessions": 10,
+      "users": 9,
+      "pageviews": 9
     }
   ],
   "totals": {
-    "sessions": 420,
-    "users": 358,
-    "pageviews": 427
+    "sessions": 425,
+    "users": 364,
+    "pageviews": 429
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 14
+      "count": 16
     },
     {
       "name": "kitchen",
@@ -271,31 +271,31 @@
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 17,
+  "downloads_catalog": 16,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 162
+      "users": 163
     },
     {
       "name": "Mexico",
-      "users": 51
+      "users": 52
     },
     {
       "name": "Singapore",
-      "users": 30
+      "users": 31
     },
     {
       "name": "China",
       "users": 27
     },
     {
-      "name": "Brazil",
-      "users": 8
+      "name": "Canada",
+      "users": 9
     },
     {
-      "name": "Canada",
+      "name": "Brazil",
       "users": 8
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "name": "France",
-      "users": 7
+      "users": 6
     },
     {
       "name": "Hong Kong",
