@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-06T21:02:02.532214+00:00",
+  "generated_at": "2026-12-08T02:44:01.539238+00:00",
   "daily": [
-    {
-      "date": "20261106",
-      "sessions": 9,
-      "users": 8,
-      "pageviews": 8
-    },
     {
       "date": "20261107",
       "sessions": 9,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261206",
-      "sessions": 1,
-      "users": 1,
-      "pageviews": 1
+      "sessions": 5,
+      "users": 5,
+      "pageviews": 5
+    },
+    {
+      "date": "20261207",
+      "sessions": 7,
+      "users": 7,
+      "pageviews": 7
     }
   ],
   "totals": {
-    "sessions": 418,
-    "users": 354,
-    "pageviews": 424
+    "sessions": 420,
+    "users": 358,
+    "pageviews": 427
   },
   "applications": [
     {
@@ -210,11 +210,11 @@
   "colors_viewed": [
     {
       "name": "Calacatta Bengala",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Iceberg",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Calacatta Florida",
@@ -222,6 +222,10 @@
     },
     {
       "name": "Galaxy White",
+      "count": 4
+    },
+    {
+      "name": "Lyra",
       "count": 4
     },
     {
@@ -234,10 +238,6 @@
     },
     {
       "name": "Iced White",
-      "count": 3
-    },
-    {
-      "name": "Lyra",
       "count": 3
     },
     {
@@ -271,28 +271,24 @@
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 19,
+  "downloads_catalog": 17,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 157
+      "users": 162
     },
     {
       "name": "Mexico",
-      "users": 50
+      "users": 51
     },
     {
       "name": "Singapore",
-      "users": 31
+      "users": 30
     },
     {
       "name": "China",
-      "users": 26
-    },
-    {
-      "name": "(not set)",
-      "users": 8
+      "users": 27
     },
     {
       "name": "Brazil",
@@ -301,6 +297,10 @@
     {
       "name": "Canada",
       "users": 8
+    },
+    {
+      "name": "(not set)",
+      "users": 7
     },
     {
       "name": "France",
