@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:52:39.292660+00:00",
+  "generated_at": "2026-12-10T03:51:59.237678+00:00",
   "daily": [
-    {
-      "date": "20261108",
-      "sessions": 14,
-      "users": 13,
-      "pageviews": 16
-    },
     {
       "date": "20261109",
       "sessions": 14,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261208",
-      "sessions": 10,
-      "users": 9,
-      "pageviews": 9
+      "sessions": 25,
+      "users": 22,
+      "pageviews": 26
+    },
+    {
+      "date": "20261209",
+      "sessions": 26,
+      "users": 23,
+      "pageviews": 26
     }
   ],
   "totals": {
-    "sessions": 425,
-    "users": 364,
-    "pageviews": 429
+    "sessions": 452,
+    "users": 383,
+    "pageviews": 456
   },
   "applications": [
     {
@@ -210,11 +210,11 @@
   "colors_viewed": [
     {
       "name": "Calacatta Bengala",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Iceberg",
-      "count": 7
+      "count": 5
     },
     {
       "name": "Calacatta Florida",
@@ -230,6 +230,10 @@
     },
     {
       "name": "Calacatta Almond",
+      "count": 3
+    },
+    {
+      "name": "Calacatta Golden Pearl",
       "count": 3
     },
     {
@@ -253,7 +257,7 @@
       "count": 2
     },
     {
-      "name": "Calacatta Golden Pearl",
+      "name": "Calacatta Porto",
       "count": 2
     },
     {
@@ -263,24 +267,20 @@
     {
       "name": "Galaxy Sand",
       "count": 2
-    },
-    {
-      "name": "Calacatta Monaco",
-      "count": 1
     }
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 16,
+  "downloads_catalog": 17,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 163
+      "users": 179
     },
     {
       "name": "Mexico",
-      "users": 52
+      "users": 56
     },
     {
       "name": "Singapore",
@@ -288,14 +288,18 @@
     },
     {
       "name": "China",
-      "users": 27
-    },
-    {
-      "name": "Canada",
-      "users": 9
+      "users": 21
     },
     {
       "name": "Brazil",
+      "users": 8
+    },
+    {
+      "name": "Canada",
+      "users": 8
+    },
+    {
+      "name": "Hong Kong",
       "users": 8
     },
     {
@@ -304,15 +308,11 @@
     },
     {
       "name": "France",
-      "users": 6
-    },
-    {
-      "name": "Hong Kong",
-      "users": 6
+      "users": 7
     },
     {
       "name": "Germany",
-      "users": 5
+      "users": 7
     }
   ]
 }
