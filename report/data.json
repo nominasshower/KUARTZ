@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:19:53.639232+00:00",
+  "generated_at": "2026-12-12T06:18:02.677461+00:00",
   "daily": [
-    {
-      "date": "20261110",
-      "sessions": 23,
-      "users": 22,
-      "pageviews": 29
-    },
     {
       "date": "20261111",
       "sessions": 27,
@@ -183,20 +177,26 @@
     },
     {
       "date": "20261210",
-      "sessions": 9,
-      "users": 8,
-      "pageviews": 9
+      "sessions": 14,
+      "users": 13,
+      "pageviews": 15
+    },
+    {
+      "date": "20261211",
+      "sessions": 11,
+      "users": 10,
+      "pageviews": 10
     }
   ],
   "totals": {
-    "sessions": 453,
-    "users": 383,
-    "pageviews": 457
+    "sessions": 446,
+    "users": 374,
+    "pageviews": 444
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 16
+      "count": 17
     },
     {
       "name": "kitchen",
@@ -210,7 +210,7 @@
   "colors_viewed": [
     {
       "name": "Calacatta Bengala",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Iceberg",
@@ -225,10 +225,6 @@
       "count": 4
     },
     {
-      "name": "Lyra",
-      "count": 4
-    },
-    {
       "name": "Calacatta Almond",
       "count": 3
     },
@@ -237,11 +233,11 @@
       "count": 3
     },
     {
-      "name": "Calacatta Victoria",
+      "name": "Iced White",
       "count": 3
     },
     {
-      "name": "Iced White",
+      "name": "Lyra",
       "count": 3
     },
     {
@@ -253,11 +249,7 @@
       "count": 3
     },
     {
-      "name": "Calacatta Carola",
-      "count": 2
-    },
-    {
-      "name": "Calacatta Porto",
+      "name": "Calacatta Victoria",
       "count": 2
     },
     {
@@ -267,20 +259,28 @@
     {
       "name": "Galaxy Sand",
       "count": 2
+    },
+    {
+      "name": "Calacatta Carola",
+      "count": 1
+    },
+    {
+      "name": "Calacatta Monaco",
+      "count": 1
     }
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 17,
+  "downloads_catalog": 18,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 180
+      "users": 176
     },
     {
       "name": "Mexico",
-      "users": 56
+      "users": 54
     },
     {
       "name": "Singapore",
@@ -288,19 +288,19 @@
     },
     {
       "name": "China",
-      "users": 19
+      "users": 17
     },
     {
       "name": "Brazil",
       "users": 9
     },
     {
-      "name": "Canada",
+      "name": "United Kingdom",
       "users": 8
     },
     {
-      "name": "Hong Kong",
-      "users": 8
+      "name": "Canada",
+      "users": 7
     },
     {
       "name": "France",
@@ -311,7 +311,7 @@
       "users": 7
     },
     {
-      "name": "United Kingdom",
+      "name": "Hong Kong",
       "users": 7
     }
   ]
