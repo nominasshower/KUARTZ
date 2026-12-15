@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-14T04:04:32.786561+00:00",
+  "generated_at": "2026-12-15T10:29:02.314385+00:00",
   "daily": [
-    {
-      "date": "20261113",
-      "sessions": 17,
-      "users": 12,
-      "pageviews": 14
-    },
-    {
-      "date": "20261114",
-      "sessions": 5,
-      "users": 3,
-      "pageviews": 4
-    },
     {
       "date": "20261115",
       "sessions": 5,
@@ -183,15 +171,21 @@
     },
     {
       "date": "20261213",
-      "sessions": 5,
-      "users": 4,
-      "pageviews": 4
+      "sessions": 9,
+      "users": 8,
+      "pageviews": 8
+    },
+    {
+      "date": "20261214",
+      "sessions": 12,
+      "users": 10,
+      "pageviews": 12
     }
   ],
   "totals": {
-    "sessions": 418,
-    "users": 353,
-    "pageviews": 419
+    "sessions": 411,
+    "users": 354,
+    "pageviews": 417
   },
   "applications": [
     {
@@ -221,15 +215,15 @@
       "count": 4
     },
     {
-      "name": "Galaxy White",
-      "count": 4
-    },
-    {
       "name": "Calacatta Almond",
       "count": 3
     },
     {
       "name": "Calacatta Golden Pearl",
+      "count": 3
+    },
+    {
+      "name": "Galaxy White",
       "count": 3
     },
     {
@@ -276,35 +270,31 @@
   "countries": [
     {
       "name": "United States",
-      "users": 170
+      "users": 166
     },
     {
       "name": "Mexico",
-      "users": 50
+      "users": 47
+    },
+    {
+      "name": "China",
+      "users": 21
     },
     {
       "name": "Singapore",
       "users": 21
     },
     {
-      "name": "China",
-      "users": 17
-    },
-    {
       "name": "Brazil",
-      "users": 8
+      "users": 10
     },
     {
       "name": "Germany",
-      "users": 8
+      "users": 10
     },
     {
       "name": "United Kingdom",
       "users": 8
-    },
-    {
-      "name": "Canada",
-      "users": 7
     },
     {
       "name": "France",
@@ -312,6 +302,10 @@
     },
     {
       "name": "Hong Kong",
+      "users": 7
+    },
+    {
+      "name": "India",
       "users": 7
     }
   ]
