@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-16T21:28:49.907967+00:00",
+  "generated_at": "2026-12-17T18:10:23.891083+00:00",
   "daily": [
-    {
-      "date": "20261116",
-      "sessions": 10,
-      "users": 10,
-      "pageviews": 10
-    },
     {
       "date": "20261117",
       "sessions": 11,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261216",
-      "sessions": 8,
-      "users": 8,
-      "pageviews": 9
+      "sessions": 20,
+      "users": 18,
+      "pageviews": 20
+    },
+    {
+      "date": "20261217",
+      "sessions": 1,
+      "users": 1,
+      "pageviews": 1
     }
   ],
   "totals": {
-    "sessions": 429,
-    "users": 369,
-    "pageviews": 436
+    "sessions": 432,
+    "users": 368,
+    "pageviews": 438
   },
   "applications": [
     {
@@ -200,11 +200,11 @@
     },
     {
       "name": "kitchen",
-      "count": 4
+      "count": 5
     },
     {
       "name": "walls",
-      "count": 2
+      "count": 3
     }
   ],
   "colors_viewed": [
@@ -214,6 +214,10 @@
     },
     {
       "name": "Iceberg",
+      "count": 5
+    },
+    {
+      "name": "Pure White",
       "count": 5
     },
     {
@@ -238,10 +242,6 @@
     },
     {
       "name": "Lyra",
-      "count": 3
-    },
-    {
-      "name": "Pure White",
       "count": 3
     },
     {
@@ -271,24 +271,24 @@
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 19,
+  "downloads_catalog": 20,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 174
+      "users": 176
     },
     {
       "name": "Mexico",
-      "users": 49
-    },
-    {
-      "name": "Singapore",
-      "users": 22
+      "users": 51
     },
     {
       "name": "China",
       "users": 21
+    },
+    {
+      "name": "Singapore",
+      "users": 20
     },
     {
       "name": "Brazil",
@@ -307,12 +307,12 @@
       "users": 8
     },
     {
-      "name": "France",
+      "name": "Hong Kong",
       "users": 7
     },
     {
-      "name": "Hong Kong",
-      "users": 7
+      "name": "Canada",
+      "users": 6
     }
   ]
 }
