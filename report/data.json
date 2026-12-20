@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:25:36.719934+00:00",
+  "generated_at": "2026-12-20T17:34:59.272821+00:00",
   "daily": [
-    {
-      "date": "20261119",
-      "sessions": 19,
-      "users": 18,
-      "pageviews": 22
-    },
     {
       "date": "20261120",
       "sessions": 11,
@@ -183,20 +177,26 @@
     },
     {
       "date": "20261219",
-      "sessions": 3,
-      "users": 3,
-      "pageviews": 2
+      "sessions": 10,
+      "users": 10,
+      "pageviews": 10
+    },
+    {
+      "date": "20261220",
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 4
     }
   ],
   "totals": {
-    "sessions": 445,
-    "users": 381,
-    "pageviews": 454
+    "sessions": 437,
+    "users": 374,
+    "pageviews": 444
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 20
+      "count": 14
     },
     {
       "name": "kitchen",
@@ -221,15 +221,15 @@
       "count": 5
     },
     {
-      "name": "Pure White",
-      "count": 5
-    },
-    {
       "name": "Calacatta Florida",
       "count": 4
     },
     {
       "name": "Calacatta Golden Pearl",
+      "count": 4
+    },
+    {
+      "name": "Pure White",
       "count": 4
     },
     {
@@ -253,6 +253,10 @@
       "count": 3
     },
     {
+      "name": "Calacatta Carola",
+      "count": 2
+    },
+    {
       "name": "Calacatta Porto",
       "count": 2
     },
@@ -263,24 +267,20 @@
     {
       "name": "Frost White",
       "count": 2
-    },
-    {
-      "name": "Calacatta Carola",
-      "count": 1
     }
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 22,
+  "downloads_catalog": 20,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 183
+      "users": 178
     },
     {
       "name": "Mexico",
-      "users": 57
+      "users": 56
     },
     {
       "name": "China",
@@ -288,19 +288,19 @@
     },
     {
       "name": "Singapore",
-      "users": 16
-    },
-    {
-      "name": "United Kingdom",
-      "users": 12
+      "users": 15
     },
     {
       "name": "Brazil",
       "users": 11
     },
     {
+      "name": "United Kingdom",
+      "users": 11
+    },
+    {
       "name": "Germany",
-      "users": 9
+      "users": 10
     },
     {
       "name": "Hong Kong",
