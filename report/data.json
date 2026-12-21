@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-20T17:34:59.272821+00:00",
+  "generated_at": "2026-12-21T21:24:29.298687+00:00",
   "daily": [
-    {
-      "date": "20261120",
-      "sessions": 11,
-      "users": 9,
-      "pageviews": 10
-    },
     {
       "date": "20261121",
       "sessions": 6,
@@ -183,24 +177,30 @@
     },
     {
       "date": "20261220",
-      "sessions": 4,
-      "users": 4,
-      "pageviews": 4
+      "sessions": 18,
+      "users": 16,
+      "pageviews": 21
+    },
+    {
+      "date": "20261221",
+      "sessions": 6,
+      "users": 6,
+      "pageviews": 6
     }
   ],
   "totals": {
-    "sessions": 437,
-    "users": 374,
-    "pageviews": 444
+    "sessions": 446,
+    "users": 382,
+    "pageviews": 457
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 14
+      "count": 13
     },
     {
       "name": "kitchen",
-      "count": 5
+      "count": 6
     },
     {
       "name": "walls",
@@ -209,11 +209,11 @@
   ],
   "colors_viewed": [
     {
-      "name": "Calacatta Bengala",
-      "count": 7
+      "name": "Calacatta Almond",
+      "count": 6
     },
     {
-      "name": "Calacatta Almond",
+      "name": "Calacatta Bengala",
       "count": 6
     },
     {
@@ -221,16 +221,16 @@
       "count": 5
     },
     {
-      "name": "Calacatta Florida",
+      "name": "Pure White",
       "count": 4
+    },
+    {
+      "name": "Calacatta Florida",
+      "count": 3
     },
     {
       "name": "Calacatta Golden Pearl",
-      "count": 4
-    },
-    {
-      "name": "Pure White",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Galaxy Sand",
@@ -276,31 +276,31 @@
   "countries": [
     {
       "name": "United States",
-      "users": 178
+      "users": 176
     },
     {
       "name": "Mexico",
-      "users": 56
+      "users": 54
     },
     {
       "name": "China",
-      "users": 19
+      "users": 22
     },
     {
       "name": "Singapore",
-      "users": 15
+      "users": 13
     },
     {
       "name": "Brazil",
-      "users": 11
+      "users": 12
+    },
+    {
+      "name": "Germany",
+      "users": 12
     },
     {
       "name": "United Kingdom",
       "users": 11
-    },
-    {
-      "name": "Germany",
-      "users": 10
     },
     {
       "name": "Hong Kong",
@@ -312,7 +312,7 @@
     },
     {
       "name": "Canada",
-      "users": 6
+      "users": 7
     }
   ]
 }
