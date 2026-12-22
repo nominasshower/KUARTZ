@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:24:29.298687+00:00",
+  "generated_at": "2026-12-22T19:46:38.469495+00:00",
   "daily": [
-    {
-      "date": "20261121",
-      "sessions": 6,
-      "users": 6,
-      "pageviews": 6
-    },
     {
       "date": "20261122",
       "sessions": 9,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261221",
+      "sessions": 15,
+      "users": 15,
+      "pageviews": 15
+    },
+    {
+      "date": "20261222",
       "sessions": 6,
-      "users": 6,
+      "users": 5,
       "pageviews": 6
     }
   ],
   "totals": {
-    "sessions": 446,
-    "users": 382,
-    "pageviews": 457
+    "sessions": 455,
+    "users": 390,
+    "pageviews": 466
   },
   "applications": [
     {
@@ -241,10 +241,6 @@
       "count": 3
     },
     {
-      "name": "Iced White",
-      "count": 3
-    },
-    {
       "name": "Lyra",
       "count": 3
     },
@@ -267,6 +263,10 @@
     {
       "name": "Frost White",
       "count": 2
+    },
+    {
+      "name": "Iced White",
+      "count": 2
     }
   ],
   "leads_by_color": [],
@@ -276,7 +276,7 @@
   "countries": [
     {
       "name": "United States",
-      "users": 176
+      "users": 181
     },
     {
       "name": "Mexico",
@@ -284,7 +284,11 @@
     },
     {
       "name": "China",
-      "users": 22
+      "users": 21
+    },
+    {
+      "name": "Germany",
+      "users": 13
     },
     {
       "name": "Singapore",
@@ -295,12 +299,12 @@
       "users": 12
     },
     {
-      "name": "Germany",
+      "name": "United Kingdom",
       "users": 12
     },
     {
-      "name": "United Kingdom",
-      "users": 11
+      "name": "France",
+      "users": 9
     },
     {
       "name": "Hong Kong",
@@ -309,10 +313,6 @@
     {
       "name": "India",
       "users": 8
-    },
-    {
-      "name": "Canada",
-      "users": 7
     }
   ]
 }
