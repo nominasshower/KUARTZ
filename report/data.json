@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:25:39.721427+00:00",
+  "generated_at": "2026-12-24T19:20:54.942047+00:00",
   "daily": [
-    {
-      "date": "20261123",
-      "sessions": 8,
-      "users": 6,
-      "pageviews": 8
-    },
     {
       "date": "20261124",
       "sessions": 15,
@@ -183,24 +177,30 @@
     },
     {
       "date": "20261223",
+      "sessions": 23,
+      "users": 23,
+      "pageviews": 24
+    },
+    {
+      "date": "20261224",
       "sessions": 4,
-      "users": 4,
-      "pageviews": 4
+      "users": 3,
+      "pageviews": 5
     }
   ],
   "totals": {
-    "sessions": 457,
-    "users": 391,
-    "pageviews": 468
+    "sessions": 472,
+    "users": 407,
+    "pageviews": 485
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 13
+      "count": 14
     },
     {
       "name": "kitchen",
-      "count": 6
+      "count": 7
     },
     {
       "name": "walls",
@@ -271,20 +271,20 @@
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 20,
+  "downloads_catalog": 19,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 183
+      "users": 191
     },
     {
       "name": "Mexico",
-      "users": 54
+      "users": 56
     },
     {
       "name": "China",
-      "users": 21
+      "users": 26
     },
     {
       "name": "Germany",
@@ -299,12 +299,12 @@
       "users": 11
     },
     {
-      "name": "United Kingdom",
+      "name": "France",
       "users": 11
     },
     {
-      "name": "France",
-      "users": 9
+      "name": "United Kingdom",
+      "users": 11
     },
     {
       "name": "Hong Kong",
@@ -312,7 +312,7 @@
     },
     {
       "name": "India",
-      "users": 8
+      "users": 9
     }
   ]
 }
