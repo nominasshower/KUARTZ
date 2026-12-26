@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-25T19:09:16.553289+00:00",
+  "generated_at": "2026-12-26T17:53:56.710851+00:00",
   "daily": [
-    {
-      "date": "20261125",
-      "sessions": 13,
-      "users": 11,
-      "pageviews": 12
-    },
     {
       "date": "20261126",
       "sessions": 17,
@@ -183,28 +177,28 @@
     },
     {
       "date": "20261225",
-      "sessions": 1,
-      "users": 1,
-      "pageviews": 1
+      "sessions": 4,
+      "users": 4,
+      "pageviews": 5
     }
   ],
   "totals": {
-    "sessions": 459,
-    "users": 396,
-    "pageviews": 473
+    "sessions": 449,
+    "users": 388,
+    "pageviews": 465
   },
   "applications": [
     {
       "name": "vanity",
-      "count": 14
+      "count": 13
     },
     {
       "name": "kitchen",
-      "count": 7
+      "count": 6
     },
     {
       "name": "walls",
-      "count": 4
+      "count": 3
     }
   ],
   "colors_viewed": [
@@ -249,10 +243,6 @@
       "count": 3
     },
     {
-      "name": "Lyra",
-      "count": 3
-    },
-    {
       "name": "Snow White",
       "count": 3
     },
@@ -267,20 +257,24 @@
     {
       "name": "Iced White",
       "count": 2
+    },
+    {
+      "name": "Lyra",
+      "count": 2
     }
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 19,
+  "downloads_catalog": 15,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 187
+      "users": 183
     },
     {
       "name": "Mexico",
-      "users": 54
+      "users": 52
     },
     {
       "name": "China",
@@ -288,14 +282,10 @@
     },
     {
       "name": "Germany",
-      "users": 13
+      "users": 14
     },
     {
       "name": "France",
-      "users": 11
-    },
-    {
-      "name": "Singapore",
       "users": 11
     },
     {
@@ -312,6 +302,10 @@
     },
     {
       "name": "India",
+      "users": 9
+    },
+    {
+      "name": "Singapore",
       "users": 9
     }
   ]
