@@ -1,12 +1,6 @@
 {
-  "generated_at": "2026-12-29T20:34:58.709013+00:00",
+  "generated_at": "2026-12-30T23:48:22.430047+00:00",
   "daily": [
-    {
-      "date": "20261129",
-      "sessions": 22,
-      "users": 18,
-      "pageviews": 20
-    },
     {
       "date": "20261130",
       "sessions": 15,
@@ -183,15 +177,21 @@
     },
     {
       "date": "20261229",
-      "sessions": 7,
-      "users": 7,
-      "pageviews": 7
+      "sessions": 23,
+      "users": 22,
+      "pageviews": 24
+    },
+    {
+      "date": "20261230",
+      "sessions": 10,
+      "users": 10,
+      "pageviews": 10
     }
   ],
   "totals": {
-    "sessions": 441,
-    "users": 388,
-    "pageviews": 463
+    "sessions": 445,
+    "users": 395,
+    "pageviews": 470
   },
   "applications": [
     {
@@ -213,15 +213,15 @@
       "count": 8
     },
     {
-      "name": "Calacatta Almond",
+      "name": "Calacatta Carola",
       "count": 5
     },
     {
-      "name": "Calacatta Carola",
-      "count": 4
+      "name": "Calacatta Florida",
+      "count": 5
     },
     {
-      "name": "Calacatta Florida",
+      "name": "Calacatta Almond",
       "count": 4
     },
     {
@@ -241,10 +241,6 @@
       "count": 3
     },
     {
-      "name": "Calacatta Statuario",
-      "count": 3
-    },
-    {
       "name": "Calacatta Victoria",
       "count": 3
     },
@@ -261,6 +257,10 @@
       "count": 2
     },
     {
+      "name": "Calacatta Statuario",
+      "count": 2
+    },
+    {
       "name": "Frost White",
       "count": 2
     },
@@ -271,24 +271,24 @@
   ],
   "leads_by_color": [],
   "total_leads": 0,
-  "downloads_catalog": 15,
+  "downloads_catalog": 14,
   "quote_form_submits": 0,
   "countries": [
     {
       "name": "United States",
-      "users": 179
+      "users": 183
     },
     {
       "name": "Mexico",
-      "users": 52
+      "users": 55
     },
     {
       "name": "China",
-      "users": 29
+      "users": 23
     },
     {
       "name": "France",
-      "users": 17
+      "users": 18
     },
     {
       "name": "Germany",
@@ -303,16 +303,16 @@
       "users": 11
     },
     {
+      "name": "Singapore",
+      "users": 10
+    },
+    {
       "name": "Brazil",
       "users": 8
     },
     {
       "name": "India",
       "users": 8
-    },
-    {
-      "name": "Singapore",
-      "users": 7
     }
   ]
 }
